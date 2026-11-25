@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function AboutUs() {
     return (
-        <section id="about-us" className="min-h-screen flex items-center bg-white px-6 py-20 sm:px-8 lg:px-16">
+        <section id="sobre-nosotros" className="min-h-screen flex items-center bg-white px-6 py-20 sm:px-8 lg:px-16">
             <div className="max-w-6xl mx-auto w-full">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                     {/* Imagen - Izquierda */}
