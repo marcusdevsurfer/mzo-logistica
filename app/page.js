@@ -2,8 +2,8 @@ import AboutUs from "./Components/AboutUs";
 import Header from "./Components/Header";
 import Services from "./Components/Services";
 import Video from "./Components/Video";
-import Footer from "./Components/Footer";
 import FooterV2 from "./Components/FooterV2";
+import Contact from "./Components/Contact";
 export default function Home() {
   return (
     <main className="w-full font-sans">
@@ -20,6 +20,7 @@ export default function Home() {
       </section>
       <AboutUs />
       <Services />
+      <Contact />
       <FooterV2 />
       {/* <Footer /> */}
     </main>
