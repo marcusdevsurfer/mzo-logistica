@@ -2,67 +2,69 @@ import Image from "next/image";
 
 export default function FooterV2() {
     return (
-        <footer className="bg-black text-white px-6 py-8 sm:px-8 lg:px-16 w-full">
+        <footer className="bg-black text-white px-4 py-6 sm:px-8 lg:px-16 w-full">
             <div className="max-w-6xl mx-auto w-full">
-                <div className="grid grid-cols-1 md:grid-cols-4 gap-4 sm:gap-6 font-source-sans w-full">
-                    <div className="col-span-1 md:col-span-2 text-start min-w-0">
-                        <div className="mb-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-4 font-source-sans w-full">
+                    <div className="col-span-1 sm:col-span-2 lg:col-span-2 text-start min-w-0">
+                        <div className="mb-4 sm:mb-6">
                             <Image
                                 src="/zlo.webp"
                                 alt="Logo zlo"
-                                width={180}
-                                height={250}
+                                width={140}
+                                height={180}
                             />
                         </div>
-                        <div className="flex flex-col items-start gap-2 overflow-hidden">
-                            <div className="inline-flex gap-2">
+                        <div className="flex flex-col items-start gap-3 overflow-hidden">
+                            <div className="inline-flex gap-2 items-start">
                                 <Image
                                     src="/svgs/pin.svg"
                                     alt="Social Icon"
-                                    width={24}
-                                    height={24}
+                                    width={20}
+                                    height={20}
+                                    className="shrink-0 mt-0.5"
                                 />
-                                <p className="text-sm sm:text-base wrap-break-word">Calle Conocida, Tapeixtles Manzanillo, Colima, México</p>
+                                <p className="text-xs sm:text-sm wrap-break-word">Calle Conocida, Tapeixtles Manzanillo, Colima, México</p>
                             </div>
 
-                            <div className="inline-flex gap-2">
+                            <div className="inline-flex gap-2 items-start">
                                 <Image
                                     src="/svgs/email.svg"
                                     alt="Email Icon"
-                                    width={24}
-                                    height={24}
+                                    width={20}
+                                    height={20}
+                                    className="shrink-0 mt-0.5"
                                 />
-                                <span className="text-sm sm:text-base">comercializacion@logisticaytransporte.com</span>
+                                <span className="text-xs sm:text-sm wrap-break-word">comercializacion@logisticaytransporte.com</span>
                             </div>
                         </div>
                     </div>
                     <div className="text-start min-w-0">
-                        <div className="mb-6">
-                            <h4 className="text-xl font-bold">Horarios</h4>
+                        <div className="mb-4 sm:mb-6">
+                            <h4 className="text-base sm:text-lg font-bold">Horarios</h4>
                         </div>
-                        <div className="space-y-1.5">
-                            <p className="text-sm sm:text-base">Lunes a Viernes: 8:00am - 8:00pm</p>
-                            <p className="text-sm sm:text-base">Sábado 9:00am - 2:00pm</p>
-                            <p className="text-sm sm:text-base">Domingo: 10:00am - 3:00pm</p>
+                        <div className="space-y-1">
+                            <p className="text-xs sm:text-sm">Lunes a Viernes: 8:00am - 8:00pm</p>
+                            <p className="text-xs sm:text-sm">Sábado 9:00am - 2:00pm</p>
+                            <p className="text-xs sm:text-sm">Domingo: 10:00am - 3:00pm</p>
                         </div>
                     </div>
 
-                    <div className="md:text-center">
-                        <div className="mb-6">
-                            <h4 className="text-xl font-bold">Síguenos en nuestras redes sociales</h4>
+                    <div className="text-start sm:text-center min-w-0">
+                        <div className="mb-4 sm:mb-6">
+                            <h4 className="text-base sm:text-lg font-bold">Síguenos</h4>
                         </div>
-                        <div className="inline-flex gap-10">
+                        <div className="inline-flex gap-6 sm:gap-8">
                             <Image
                                 src="/svgs/insta.svg"
-                                alt="Email Icon"
-                                width={48}
-                                height={48}
+                                alt="Instagram Icon"
+                                width={36}
+                                height={36}
                             />
                             <Image
                                 src="/svgs/fb.svg"
-                                alt="Email Icon"
-                                width={48}
-                                height={48}
+                                alt="Facebook Icon"
+                                width={36}
+                                height={36}
                             />
                         </div>
                     </div>
