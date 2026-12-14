@@ -20,11 +20,10 @@ export default function Home() {
         <Header />
       </section>
       <AboutUs />
-      <Values/>
+      <Values />
       <Services />
       <Contact />
       <FooterV2 />
-      {/* <Footer /> */}
     </main>
   );
 }
