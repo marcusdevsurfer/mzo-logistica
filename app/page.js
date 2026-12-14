@@ -4,6 +4,7 @@ import Services from "./Components/Services";
 import Video from "./Components/Video";
 import FooterV2 from "./Components/FooterV2";
 import Contact from "./Components/Contact";
+import Values from "./Components/Values";
 export default function Home() {
   return (
     <main className="w-full font-sans">
@@ -19,6 +20,7 @@ export default function Home() {
         <Header />
       </section>
       <AboutUs />
+      <Values/>
       <Services />
       <Contact />
       <FooterV2 />

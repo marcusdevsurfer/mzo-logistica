@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function AboutUs() {
     return (
-        <section id="sobre-nosotros" className="min-h-auto flex items-center bg-white px-4 py-12 sm:py-16 md:py-20 sm:px-8 lg:px-16">
+        <section id="sobre-nosotros" className="min-h-auto flex items-center bg-white px-4 py-12 sm:py-16 md:py-20 sm:px-8 lg:px-16 font-source-sans">
             <div className="max-w-6xl mx-auto w-full">
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 md:gap-12 lg:gap-20 items-center">
                     {/* Imagen - Izquierda */}
@@ -22,10 +22,10 @@ export default function AboutUs() {
                     <div className="flex flex-col justify-center order-1 lg:order-2">
                         <div className="mb-3 sm:mb-4">
                             <div className="w-8 h-1 bg-[#86BF59] rounded-full mb-3"></div>
-                            <h2 className="text-xs sm:text-sm font-semibold text-gray-600 uppercase tracking-wide font-source-sans">Quiénes Somos</h2>
+                            <h2 className="text-xs sm:text-sm font-semibold text-gray-600  tracking-wide font-source-sans uppercase">Quiénes Somos</h2>
                         </div>
 
-                        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-4 sm:mb-6 md:mb-8 font-source-sans leading-tight uppercase">
+                        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-black mb-4 sm:mb-6 md:mb-8 font-source-sans leading-tight ">
                             Conócenos
                         </h1>
 
