@@ -9,6 +9,7 @@ import Float from "./Components/Float";
 export default function Home() {
   return (
     <main className="w-full font-sans">
+      <Header />
       <section
         id="inicio"
         className="relative isolate grid min-h-svh w-full grid-rows-[auto_1fr] overflow-hidden bg-black"
@@ -18,7 +19,6 @@ export default function Home() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 z-10 bg-linear-to-b from-black/70 via-black/10 to-black/35"
         />
-        <Header />
       </section>
       <AboutUs />
       <Values />

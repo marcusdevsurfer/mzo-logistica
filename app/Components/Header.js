@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Header() {
     return (
-        <header className="relative z-20 grid w-full grid-cols-1 items-center gap-3 sm:gap-4 bg-black px-4 py-4 sm:py-6 sm:grid-cols-[auto_1fr] sm:px-8 lg:px-16">
+        <header className="sticky top-0 z-20 grid w-full grid-cols-1 items-center gap-3 sm:gap-4 bg-black px-4 py-4 sm:py-6 sm:grid-cols-[auto_1fr] sm:px-8 lg:px-16">
             <Image
                 className="mx-auto h-auto w-32 sm:w-40 md:w-48 cursor-pointer sm:mx-0"
                 loading="eager"
