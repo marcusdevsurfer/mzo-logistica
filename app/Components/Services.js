@@ -13,7 +13,7 @@ export default function Service() {
     ]
 
     return (
-        <section id="servicios" className="bg-gray-50 text-black px-4 py-12 sm:py-16 md:py-20 sm:px-8 lg:px-16">
+        <section id="servicios" className="bg-white text-black px-4 py-12 sm:py-16 md:py-20 sm:px-8 lg:px-16">
             <div className="max-w-6xl mx-auto w-full">
                 {/* Header */}
                 <div className="mb-12 sm:mb-16">

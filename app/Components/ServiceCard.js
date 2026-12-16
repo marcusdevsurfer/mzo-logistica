@@ -1,7 +1,7 @@
 export default function ServiceCard({ service }) {
     const { title, icon } = service;
     return (
-        <div className="p-4 sm:p-6 rounded-2xl sm:rounded-4xl bg-gray-50 shadow-md hover:shadow-lg transition-shadow duration-300">
+        <div className="p-4 sm:p-6 sm:rounded-xl bg-gray-50 hover:shadow-sm transition-shadow duration-200">
             {icon && (
                 <div className="mb-3 sm:mb-4 flex justify-center">
                     <img
