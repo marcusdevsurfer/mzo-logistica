@@ -9,7 +9,7 @@ export default function Float() {
             id: 1,
             name: "Nissan Pick Up",
             modality: "Carga general",
-            image: "/float/unit-1.png",
+            image: "/float/unit-5.png",
             model: "2024",
             capacity: "1,300.00 toneladas",
             dimensions: "2.20m largo x 1.14m ancho",    
