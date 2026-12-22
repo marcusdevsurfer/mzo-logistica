@@ -7,6 +7,17 @@ export default function Float() {
     const units = [
         {
             id: 1,
+            name: "Nissan Pick Up",
+            modality: "Carga general",
+            image: "/float/unit-1.png",
+            model: "2024",
+            capacity: "1,300.00 toneladas",
+            dimensions: "2.20m largo x 1.14m ancho",    
+            cargo: "Carga general",
+            equipment: "Plataforma"
+        },
+        {
+            id: 2,
             name: "ISUZU",
             modality: "Caja seca",
             image: "/float/unit-1.png",
@@ -17,7 +28,7 @@ export default function Float() {
             equipment: "Un seguro o candado cuello de botella"
         },
         {
-            id: 2,
+            id: 3,
             name: "RABON",
             modality: "Plataforma",
             image: "/float/unit-2.png",
@@ -28,7 +39,7 @@ export default function Float() {
             equipment: "Plataforma, caja seca y porta contenedor de 20 DC"
         },
         {
-            id: 3,
+            id: 4,
             name: "RABON",
             modality: "Plataforma",
             image: "/float/unit-3.png",
