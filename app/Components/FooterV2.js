@@ -54,18 +54,30 @@ export default function FooterV2() {
                             <h4 className="text-base sm:text-lg font-bold">Síguenos</h4>
                         </div>
                         <div className="inline-flex gap-6 sm:gap-8">
-                            <Image
-                                src="/svgs/insta.svg"
-                                alt="Instagram Icon"
-                                width={36}
-                                height={36}
-                            />
-                            <Image
-                                src="/svgs/fb.svg"
-                                alt="Facebook Icon"
-                                width={36}
-                                height={36}
-                            />
+                            <a
+                            href="https://www.instagram.com/logistica_transporte_zlo/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            >
+                                <Image
+                                    src="/svgs/insta.svg"
+                                    alt="Instagram Icon"
+                                    width={36}
+                                    height={36}
+                                />
+                            </a>
+                            <a
+                            href="https://www.facebook.com/LOGISTICATRANSPORTEZLO/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            >
+                                <Image
+                                    src="/svgs/fb.svg"
+                                    alt="Facebook Icon"
+                                    width={36}
+                                    height={36}
+                                />
+                            </a>
                         </div>
                     </div>
                 </div>
